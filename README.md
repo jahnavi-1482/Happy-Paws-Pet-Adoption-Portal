@@ -128,8 +128,14 @@ It helps connect animals in need of homes with people who are willing to provide
 
 **Jahnavi Padamati**
 
-GitHub: [jahnavi-1482](https://github.com/jahnavi-1482)
+GitHub: [jahnavi-1482](https://github.com/jahnavi-1482)<img width="1151" height="414" alt="Screenshot 2026-12-04 022115" src="https://github.com/user-attachments/assets/5ed3ad47-a5d6-4243-8de4-3acff6bb6fb0" />
+
+<img width="1157" height="451" alt="Screenshot 2026-12-04 022249" src="https://github.com/user-attachments/assets/cbbeb598-9372-4edd-a1ad-a42e9632cc9c" />
+
+
 
 ---
 
 ⭐ If you like this project, consider giving it a star!
+<img width="1151" height="414" alt="image" src="https://github.com/user-attachments/assets/769c906c-e85e-4a69-a947-70b4beeae2ba" 
+
