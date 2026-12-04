@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Available Pets - Happy Paws</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <nav>
+        <h2>Happy Paws 🐾</h2>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="pets.html">Available Pets</a></li>
+            <li><a href="adoption.html">Adopt</a></li>
+            <li><a href="admin.html">Admin</a></li>
+        </ul>
+    </nav>
+
+    <section class="pets-section">
+        <h1>Available Pets</h1>
+        <p>Find your new best friend!</p>
+
+       <!-- Search and Filter Pets -->
+
+<div class="pet-search">
+
+    <input
+        type="text"
+        id="searchPet"
+        placeholder="Search pets by name or breed..."
+    >
+
+    <select id="filterType">
+        <option value="">All Animals</option>
+        <option value="Dog">Dogs</option>
+        <option value="Cat">Cats</option>
+        <option value="Rabbit">Rabbits</option>
+    </select>
+
+</div>
+
+<!-- Display Pets -->
+
+<div id="petList" class="pet-container">
+    <p>Loading pets...</p>
+</div>
+    </section>
+
+    <script src="js/pets.js"></script>
+
+</body>
+</html>

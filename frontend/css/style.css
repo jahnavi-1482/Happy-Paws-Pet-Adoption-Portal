@@ -1,0 +1,532 @@
+/* General Website Styling */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fffaf5;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Navigation Bar */
+
+nav {
+    background-color: #ff914d;
+    padding: 18px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+nav h2 {
+    color: white;
+    font-size: 26px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+nav ul li a:hover {
+    color: #333;
+}
+
+/* General Buttons */
+
+.btn {
+    display: inline-block;
+    background-color: #ff914d;
+    color: white;
+    padding: 12px 22px;
+    border: none;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: #e87532;
+    transform: translateY(-2px);
+}
+
+/* Available Pets Page */
+
+.pets-section {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.pets-section h1 {
+    color: #e67e45;
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.pet-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin-top: 35px;
+}
+
+.pet-card {
+    background: white;
+    width: 260px;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 3px 12px #ddd;
+    text-align: left;
+    transition: 0.3s;
+}
+
+.pet-card:hover {
+    transform: translateY(-8px);
+}
+
+.pet-card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.pet-card h3 {
+    color: #e67e45;
+    margin: 15px 0;
+    font-size: 22px;
+}
+
+.pet-card p {
+    margin: 10px 0;
+    font-size: 15px;
+}
+
+.pet-card .btn {
+    display: block;
+    text-align: center;
+    margin-top: 18px;
+}
+
+/* Adoption Form */
+
+.form-section {
+    max-width: 500px;
+    margin: 50px auto;
+    padding: 30px;
+    background: white;
+    box-shadow: 0 3px 15px #ddd;
+    border-radius: 15px;
+}
+
+.form-section h2 {
+    text-align: center;
+    color: #e67e45;
+    margin-bottom: 15px;
+}
+
+.form-section p {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.form-section label {
+    display: block;
+    margin-bottom: 7px;
+    font-weight: bold;
+}
+
+.form-section input,
+.form-section select,
+.form-section textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 18px;
+    border: 1px solid #ccc;
+    border-radius: 7px;
+    font-size: 15px;
+}
+
+.form-section textarea {
+    height: 100px;
+    resize: vertical;
+}
+
+.form-section button {
+    width: 100%;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+#message {
+    color: green;
+    margin-top: 20px;
+}
+
+/* Admin Dashboard */
+
+.admin-section {
+    padding: 40px;
+    text-align: center;
+}
+
+.admin-section h1 {
+    color: #333;
+    margin-bottom: 10px;
+    font-size: 32px;
+}
+
+.admin-section > p {
+    margin-bottom: 20px;
+}
+
+.admin-section table {
+    width: 100%;
+    margin-top: 30px;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 3px 15px #ddd;
+}
+
+th, td {
+    padding: 15px;
+    border: 1px solid #ddd;
+    text-align: center;
+}
+
+th {
+    background-color: #ff914d;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background-color: #fff4ec;
+}
+
+/* Admin Action Buttons */
+
+.admin-section button {
+    padding: 8px 12px;
+    margin: 3px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    color: white;
+    background-color: #28a745;
+}
+
+.admin-section button:hover {
+    opacity: 0.8;
+}
+
+.admin-section button:last-child {
+    background-color: #dc3545;
+}
+
+/* Footer */
+
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 18px;
+    margin-top: 40px;
+}
+
+/* Mobile Responsive Design */
+
+@media (max-width: 768px) {
+
+    nav {
+        flex-direction: column;
+        gap: 15px;
+        padding: 20px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .admin-section {
+        padding: 20px 10px;
+        overflow-x: auto;
+    }
+
+    .admin-section table {
+        min-width: 700px;
+    }
+
+    .form-section {
+        margin: 25px 15px;
+        padding: 20px;
+    }
+
+    .pet-card {
+        width: 90%;
+        max-width: 320px;
+    }
+
+}
+/* Home Page Hero */
+
+.hero {
+    min-height: 420px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 40px 20px;
+    background: linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)),
+    url("https://images.unsplash.com/photo-1552053831-71594a27632d");
+    background-size: cover;
+    background-position: center;
+    color: white;
+}
+
+.hero-content h1 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.hero-content p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+/* About Section */
+
+.about {
+    text-align: center;
+    padding: 45px 20px;
+}
+
+.about h2 {
+    color: #e67e45;
+    margin-bottom: 15px;
+}
+
+/* Why Adopt Section */
+
+.why-adopt {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.why-adopt h2 {
+    color: #e67e45;
+    margin-bottom: 30px;
+}
+
+.why-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.why-card {
+    background: white;
+    padding: 25px;
+    width: 260px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px #ddd;
+}
+
+.why-card h3 {
+    color: #e67e45;
+    margin-bottom: 12px;
+}
+
+/* Mobile Hero */
+
+@media (max-width: 768px) {
+    .hero-content h1 {
+        font-size: 30px;
+    }
+}
+/* Pet Search */
+
+.pet-search {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin: 25px auto;
+    flex-wrap: wrap;
+}
+
+.pet-search input,
+.pet-search select {
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+.pet-search input {
+    width: 280px;
+}
+
+.pet-search select {
+    width: 150px;
+}
+/* Home Page Hero Section */
+
+.hero {
+    min-height: 450px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 40px 20px;
+    background: linear-gradient(135deg, #ffe0e9, #fff0d9);
+}
+
+.hero-content {
+    max-width: 700px;
+}
+
+.hero-content h1 {
+    font-size: 42px;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    font-size: 18px;
+    line-height: 1.7;
+    margin-bottom: 25px;
+    color: #555;
+}
+
+/* Buttons */
+
+.btn {
+    display: inline-block;
+    background-color: #ff6b81;
+    color: white;
+    padding: 12px 25px;
+    margin: 8px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: #e84362;
+    transform: translateY(-3px);
+}
+
+/* About Section */
+
+.about {
+    text-align: center;
+    padding: 55px 20px;
+    background-color: white;
+}
+
+.about h2 {
+    color: #ff6b81;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.about p {
+    max-width: 750px;
+    margin: auto;
+    line-height: 1.8;
+    font-size: 17px;
+}
+
+/* Why Adopt Section */
+
+.why-adopt {
+    text-align: center;
+    padding: 55px 20px;
+    background-color: #fff5f6;
+}
+
+.why-adopt h2 {
+    font-size: 30px;
+    margin-bottom: 35px;
+    color: #333;
+}
+
+.why-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.why-card {
+    background-color: white;
+    padding: 30px;
+    width: 250px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.why-card:hover {
+    transform: translateY(-8px);
+}
+
+.why-card h3 {
+    color: #ff6b81;
+    margin-bottom: 15px;
+}
+
+.why-card p {
+    line-height: 1.6;
+}
+
+/* Footer */
+
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 600px) {
+
+    .hero-content h1 {
+        font-size: 30px;
+    }
+
+    .why-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .why-card {
+        width: 80%;
+    }
+
+}
